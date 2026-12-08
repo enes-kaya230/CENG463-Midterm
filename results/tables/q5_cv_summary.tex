@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+model & CV macro-F1 mean & CV macro-F1 sd & min & max & accuracy mean & accuracy sd & ROC-AUC mean & PR-AUC mean & tuning CV (Q2/Q4, 5-fold) \\
+\midrule
+Gradient boosting & 0.8165 & 0.0069 & 0.8035 & 0.8252 & 0.8737 & 0.0052 & 0.9284 & 0.8296 & 0.8158 \\
+AdaBoost & 0.8089 & 0.0071 & 0.7980 & 0.8196 & 0.8668 & 0.0052 & 0.9234 & 0.8183 & 0.8128 \\
+Random forest & 0.8067 & 0.0060 & 0.7985 & 0.8171 & 0.8521 & 0.0053 & 0.9164 & 0.8031 & 0.8042 \\
+Categorical NB & 0.7969 & 0.0071 & 0.7840 & 0.8068 & 0.8378 & 0.0067 & 0.9207 & 0.8124 & 0.7955 \\
+Decision tree & 0.7937 & 0.0082 & 0.7812 & 0.8047 & 0.8590 & 0.0060 & 0.9080 & 0.7848 & 0.7951 \\
+Logistic regression & 0.7844 & 0.0066 & 0.7712 & 0.7939 & 0.8531 & 0.0042 & 0.9073 & 0.7693 & 0.7852 \\
+k-NN & 0.7762 & 0.0054 & 0.7667 & 0.7852 & 0.8459 & 0.0040 & 0.8893 & 0.7177 & 0.7763 \\
+\bottomrule
+\end{tabular}

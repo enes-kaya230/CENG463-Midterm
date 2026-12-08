@@ -1,0 +1,13 @@
+\begin{tabular}{lllp{8.5cm}}
+\toprule
+candidate & from & type & frozen hyperparameters \\
+\midrule
+Logistic regression & Q2 & linear (probabilistic) & C=10, class\_weight=None \\
+Categorical NB & Q2 & probabilistic (generative) & alpha=0.0001, fit\_prior=True, n\_bins=640 \\
+k-NN & Q2 & instance-based & n\_neighbors=15, p=2, weights=uniform \\
+Decision tree & Q4 & single tree & ccp\_alpha=0.0003, class\_weight=None, criterion=entropy, max\_depth=None, min\_samples\_leaf=5 \\
+Random forest & Q4 & ensemble (bagging) & class\_weight=balanced\_subsample, max\_depth=None, max\_features=0.3, min\_samples\_leaf=3, n\_estimators=100 \\
+AdaBoost & Q4 & ensemble (boosting) & class\_weight=None, n\_estimators=721, learning\_rate=1, base\_max\_depth=5 \\
+Gradient boosting & Q4 & ensemble (boosting) & class\_weight=None, n\_estimators=436, learning\_rate=0.05, max\_depth=5 \\
+\bottomrule
+\end{tabular}

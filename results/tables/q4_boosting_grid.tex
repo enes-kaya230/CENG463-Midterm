@@ -1,0 +1,54 @@
+\begin{tabular}{lrrlrrrrr}
+\toprule
+family & learning\_rate & depth & class\_weight & best n\_estimators & CV macro-F1 & sd & train macro-F1 & CV macro-F1 at max n \\
+\midrule
+AdaBoost & 1 & 5 & None & 721 & 0.8128 & 0.0061 & 0.8356 & 0.8115 \\
+AdaBoost & 0.5 & 5 & None & 694 & 0.8118 & 0.0069 & 0.8233 & 0.8110 \\
+AdaBoost & 1 & 3 & None & 787 & 0.8115 & 0.0057 & 0.8198 & 0.8110 \\
+AdaBoost & 1 & 4 & None & 700 & 0.8112 & 0.0078 & 0.8258 & 0.8107 \\
+AdaBoost & 0.5 & 4 & None & 774 & 0.8104 & 0.0044 & 0.8154 & 0.8094 \\
+AdaBoost & 0.1 & 5 & None & 800 & 0.8044 & 0.0034 & 0.8082 & 0.8044 \\
+AdaBoost & 1 & 2 & None & 791 & 0.8038 & 0.0063 & 0.8076 & 0.8027 \\
+AdaBoost & 0.5 & 3 & None & 789 & 0.8035 & 0.0064 & 0.8066 & 0.8031 \\
+AdaBoost & 0.1 & 4 & None & 796 & 0.8004 & 0.0056 & 0.8023 & 0.8003 \\
+AdaBoost & 1 & 4 & balanced & 797 & 0.7995 & 0.0043 & 0.8113 & 0.7988 \\
+AdaBoost & 1 & 3 & balanced & 769 & 0.7980 & 0.0048 & 0.8025 & 0.7975 \\
+AdaBoost & 1 & 5 & balanced & 403 & 0.7968 & 0.0053 & 0.8130 & 0.7953 \\
+AdaBoost & 0.5 & 2 & None & 778 & 0.7958 & 0.0057 & 0.7987 & 0.7955 \\
+AdaBoost & 1 & 1 & None & 797 & 0.7958 & 0.0065 & 0.7965 & 0.7952 \\
+AdaBoost & 0.5 & 5 & balanced & 786 & 0.7957 & 0.0053 & 0.8063 & 0.7952 \\
+AdaBoost & 0.5 & 4 & balanced & 745 & 0.7946 & 0.0044 & 0.8007 & 0.7942 \\
+AdaBoost & 0.1 & 5 & balanced & 763 & 0.7942 & 0.0044 & 0.7974 & 0.7941 \\
+AdaBoost & 0.1 & 3 & None & 786 & 0.7927 & 0.0058 & 0.7932 & 0.7926 \\
+AdaBoost & 1 & 2 & balanced & 797 & 0.7908 & 0.0081 & 0.7943 & 0.7900 \\
+AdaBoost & 0.5 & 3 & balanced & 738 & 0.7899 & 0.0054 & 0.7924 & 0.7897 \\
+AdaBoost & 0.5 & 1 & None & 775 & 0.7892 & 0.0077 & 0.7903 & 0.7886 \\
+AdaBoost & 0.1 & 4 & balanced & 800 & 0.7859 & 0.0046 & 0.7875 & 0.7859 \\
+AdaBoost & 0.5 & 2 & balanced & 797 & 0.7842 & 0.0040 & 0.7862 & 0.7835 \\
+AdaBoost & 0.1 & 2 & None & 795 & 0.7839 & 0.0091 & 0.7850 & 0.7836 \\
+AdaBoost & 1 & 1 & balanced & 754 & 0.7827 & 0.0046 & 0.7827 & 0.7819 \\
+AdaBoost & 0.1 & 3 & balanced & 741 & 0.7810 & 0.0037 & 0.7817 & 0.7806 \\
+AdaBoost & 0.5 & 1 & balanced & 796 & 0.7807 & 0.0044 & 0.7807 & 0.7805 \\
+AdaBoost & 0.1 & 1 & None & 795 & 0.7768 & 0.0080 & 0.7770 & 0.7768 \\
+AdaBoost & 0.1 & 2 & balanced & 792 & 0.7742 & 0.0043 & 0.7751 & 0.7735 \\
+AdaBoost & 0.1 & 1 & balanced & 744 & 0.7703 & 0.0032 & 0.7708 & 0.7702 \\
+Gradient boosting & 0.05 & 5 & None & 436 & 0.8158 & 0.0076 & 0.8529 & 0.8135 \\
+Gradient boosting & 0.1 & 5 & None & 160 & 0.8154 & 0.0078 & 0.8453 & 0.8071 \\
+Gradient boosting & 0.1 & 3 & None & 390 & 0.8152 & 0.0058 & 0.8336 & 0.8128 \\
+Gradient boosting & 0.05 & 3 & None & 779 & 0.8152 & 0.0048 & 0.8330 & 0.8146 \\
+Gradient boosting & 0.1 & 2 & None & 721 & 0.8149 & 0.0047 & 0.8281 & 0.8145 \\
+Gradient boosting & 0.3 & 2 & None & 319 & 0.8146 & 0.0051 & 0.8353 & 0.8126 \\
+Gradient boosting & 0.3 & 3 & None & 203 & 0.8139 & 0.0052 & 0.8474 & 0.8065 \\
+Gradient boosting & 0.3 & 5 & None & 69 & 0.8138 & 0.0067 & 0.8581 & 0.7947 \\
+Gradient boosting & 0.05 & 2 & None & 786 & 0.8104 & 0.0050 & 0.8167 & 0.8102 \\
+Gradient boosting & 0.1 & 5 & balanced & 571 & 0.8042 & 0.0045 & 0.8809 & 0.8035 \\
+Gradient boosting & 0.05 & 5 & balanced & 703 & 0.8035 & 0.0023 & 0.8533 & 0.8030 \\
+Gradient boosting & 0.1 & 3 & balanced & 765 & 0.8007 & 0.0044 & 0.8335 & 0.8004 \\
+Gradient boosting & 0.3 & 5 & balanced & 583 & 0.8006 & 0.0062 & 0.9685 & 0.7989 \\
+Gradient boosting & 0.3 & 3 & balanced & 530 & 0.8002 & 0.0042 & 0.8678 & 0.7994 \\
+Gradient boosting & 0.3 & 2 & balanced & 430 & 0.7999 & 0.0050 & 0.8232 & 0.7984 \\
+Gradient boosting & 0.1 & 2 & balanced & 769 & 0.7994 & 0.0044 & 0.8121 & 0.7994 \\
+Gradient boosting & 0.05 & 3 & balanced & 795 & 0.7985 & 0.0039 & 0.8178 & 0.7984 \\
+Gradient boosting & 0.05 & 2 & balanced & 800 & 0.7951 & 0.0046 & 0.8025 & 0.7951 \\
+\bottomrule
+\end{tabular}

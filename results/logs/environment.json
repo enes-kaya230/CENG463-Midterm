@@ -1,0 +1,27 @@
+{
+  "os": "Windows 11 (10.0.26200)",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "logical_cpus": 20,
+  "n_jobs_used": 16,
+  "ram_gb": 15.7,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "joblib": "1.6.0",
+  "runtimes_s": {
+    "q1": 214.5,
+    "q2": 1467.5,
+    "q3": 688.2,
+    "q4": 6302.4,
+    "q5": 930.9
+  },
+  "data_sha256_16": {
+    "data/raw/adult_openml1590.csv": "d273d956c28eba72",
+    "data/raw/AmesHousing.txt": "6cfe6cb525ba437d",
+    "data/splits/adult_split_seed463.csv": "11a993694710a798"
+  }
+}

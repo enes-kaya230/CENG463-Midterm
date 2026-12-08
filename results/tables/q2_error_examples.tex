@@ -1,0 +1,22 @@
+\begin{tabular}{rrlrllllrrrrrlp{3.0cm}}
+\toprule
+row\_id & age & workclass & edu & marital & occupation & relationship & sex & gain & loss & hours & y & p\_$>$50K & error & pattern \\
+\midrule
+34,734 & 51 & Federal-gov & 13 & Married-civ-spouse & Exec-managerial & Husband & Male & 0 & 1,902 & 40 & 0 & 1.000 & FP & P2 non-zero capital gain/loss \\
+45,268 & 57 & Private & 11 & Married-civ-spouse & Prof-specialty & Husband & Male & 0 & 1,902 & 45 & 0 & 0.999 & FP & P2 non-zero capital gain/loss \\
+13,783 & 51 & Private & 10 & Married-civ-spouse & Exec-managerial & Husband & Male & 0 & 1,902 & 40 & 0 & 0.999 & FP & P2 non-zero capital gain/loss \\
+8,400 & 47 & Self-emp-inc & 16 & Married-civ-spouse & Prof-specialty & Husband & Male & 0 & 0 & 50 & 0 & 0.999 & FP & P3 FP: spouse, over-confident (p $\geq$ 0.9) \\
+34,102 & 57 & Self-emp-inc & 15 & Married-civ-spouse & Prof-specialty & Husband & Male & 0 & 0 & 40 & 0 & 0.998 & FP & P3 FP: spouse, over-confident (p $\geq$ 0.9) \\
+1,418 & 55 & Self-emp-inc & 16 & Married-civ-spouse & Prof-specialty & Husband & Male & 0 & 2,179 & 60 & 0 & 0.998 & FP & P2 non-zero capital gain/loss \\
+3,453 & 74 & Private & 10 & Divorced & Sales & Not-in-family & Female & 7,262 & 0 & 30 & 1 & 0.000 & FN & P2 non-zero capital gain/loss \\
+39,554 & 22 & Private & 10 & Never-married & Other-service & Own-child & Male & 0 & 0 & 32 & 1 & 0.000 & FN & P6 FN: no spouse in household \\
+7,720 & 23 & Private & 10 & Never-married & Craft-repair & Own-child & Male & 0 & 0 & 40 & 1 & 0.000 & FN & P6 FN: no spouse in household \\
+29,128 & 21 & Private & 9 & Married-civ-spouse & Prof-specialty & Own-child & Male & 0 & 0 & 40 & 1 & 0.000 & FN & P6 FN: no spouse in household \\
+3,059 & 22 & Private & 10 & Never-married & Sales & Not-in-family & Male & 0 & 0 & 25 & 1 & 0.000 & FN & P6 FN: no spouse in household \\
+41,430 & 33 & Private & 4 & Never-married & Farming-fishing & Not-in-family & Male & 0 & 0 & 40 & 1 & 0.000 & FN & P6 FN: no spouse in household \\
+404 & 43 & Private & 9 & Married-civ-spouse & Machine-op-inspct & Husband & Male & 0 & 0 & 65 & 0 & 0.591 & FP & P1 borderline score (0.4-0.6) \\
+20,477 & 76 & Self-emp-inc & 5 & Married-civ-spouse & Prof-specialty & Husband & Male & 0 & 0 & 40 & 0 & 0.552 & FP & P1 borderline score (0.4-0.6) \\
+35,577 & 70 & Self-emp-not-inc & 9 & Married-civ-spouse & Exec-managerial & Husband & Male & 0 & 0 & 3 & 0 & 0.574 & FP & P1 borderline score (0.4-0.6) \\
+34,381 & 33 & Private & 9 & Married-civ-spouse & Craft-repair & Husband & Male & 0 & 0 & 40 & 0 & 0.550 & FP & P1 borderline score (0.4-0.6) \\
+\bottomrule
+\end{tabular}

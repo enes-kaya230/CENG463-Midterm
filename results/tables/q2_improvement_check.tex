@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrr}
+\toprule
+variant & CV macro-F1 & sd & CV accuracy & CV ROC-AUC \\
+\midrule
+Categorical NB (tuned, all attributes) & 0.7955 & 0.0048 & 0.8366 & 0.9204 \\
+Categorical NB without marital\_status and sex & 0.8041 & 0.0075 & 0.8541 & 0.9169 \\
+Categorical NB + threshold tuned in training folds & 0.8059 & 0.0088 & 0.8593 & 0.9204 \\
+Logistic regression (tuned, linear numeric effects) & 0.7852 & 0.0034 & 0.8536 & 0.9074 \\
+Logistic regression + cubic splines on numeric features & 0.7923 & 0.0042 & 0.8579 & 0.9128 \\
+\bottomrule
+\end{tabular}

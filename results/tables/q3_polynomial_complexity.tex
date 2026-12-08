@@ -1,0 +1,18 @@
+\begin{tabular}{rlrrrrrrr}
+\toprule
+degree & model & features & alpha & train RMSE & validation RMSE & train RMSE (log) & validation RMSE (log) & clipped val. predictions \\
+\midrule
+1 & OLS & 6 & -- & 28,619 & 31,456 & 0.157 & 0.162 & 0 \\
+1 & Ridge (alpha by GCV) & 6 & 10 & 28,658 & 31,516 & 0.157 & 0.162 & 0 \\
+2 & OLS & 27 & -- & 26,550 & 30,460 & 0.148 & 0.163 & 0 \\
+2 & Ridge (alpha by GCV) & 27 & 5.62 & 26,650 & 30,556 & 0.148 & 0.163 & 0 \\
+3 & OLS & 83 & -- & 24,067 & 29,160 & 0.135 & 0.166 & 0 \\
+3 & Ridge (alpha by GCV) & 83 & 100 & 24,792 & 28,963 & 0.139 & 0.170 & 0 \\
+4 & OLS & 209 & -- & 21,989 & 261,042 & 0.121 & 0.430 & 1 \\
+4 & Ridge (alpha by GCV) & 209 & 178 & 23,609 & 40,141 & 0.133 & 0.199 & 0 \\
+5 & OLS & 461 & -- & 19,137 & 540,768 & 0.101 & 3.899 & 7 \\
+5 & Ridge (alpha by GCV) & 461 & 316 & 23,588 & 68,523 & 0.132 & 0.220 & 0 \\
+6 & OLS & 923 & -- & 14,381 & 1,416,907 & 0.074 & 187 & 44 \\
+6 & Ridge (alpha by GCV) & 923 & 316 & 23,185 & 291,779 & 0.128 & 0.414 & 1 \\
+\bottomrule
+\end{tabular}

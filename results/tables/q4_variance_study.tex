@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & mean val. macro-F1 & sd across replicates & mean prediction variance & rows with unstable class (\%) \\
+\midrule
+single tree, unpruned & 0.7482 & 0.0041 & 0.0781 & 45.1 \\
+single tree, tuned & 0.7877 & 0.0035 & 0.0103 & 23.1 \\
+bagging (all features per split) & 0.7934 & 0.0030 & 0.0062 & 21.7 \\
+random forest (tuned max\_features) & 0.8025 & 0.0018 & 0.0032 & 16.3 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+procedure & CV macro-F1 & CV sd & CV ROC-AUC & Validation macro-F1 & Validation ROC-AUC & optimism (CV - val) F1 \\
+\midrule
+V0 valid pipeline & 0.7847 & 0.0037 & 0.9075 & 0.7810 & 0.9078 & 0.0037 \\
+L1 INVALID: preprocessing fitted on all rows & 0.7846 & 0.0036 & 0.9075 & 0.7810 & 0.9079 & 0.0035 \\
+L2 INVALID: target-derived profile feature & 0.9045 & 0.0041 & 0.9822 & 0.7265 & 0.8289 & 0.1779 \\
+V2 valid: in-pipeline target encoding & 0.7857 & 0.0043 & 0.9082 & 0.7821 & 0.9093 & 0.0036 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,10 @@
+\begin{tabular}{lrp{4.2cm}p{4.2cm}rr}
+\toprule
+model & Spearman rank corr. & top-3 by MDI & top-3 by permutation & fnlwgt MDI rank & fnlwgt permutation rank \\
+\midrule
+Decision tree & 0.967 & marital\_status, capital\_gain, education\_num & marital\_status, education\_num, capital\_gain & 11 & 9 \\
+Random forest & 0.714 & marital\_status, age, education\_num & marital\_status, education\_num, capital\_gain & 6 & 13 \\
+AdaBoost & 0.626 & capital\_gain, age, capital\_loss & marital\_status, capital\_gain, age & 4 & 12 \\
+Gradient boosting & 0.901 & marital\_status, capital\_gain, education\_num & marital\_status, capital\_gain, education\_num & 8 & 11 \\
+\bottomrule
+\end{tabular}

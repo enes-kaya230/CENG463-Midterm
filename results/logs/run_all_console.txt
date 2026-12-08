@@ -1,0 +1,653 @@
+[q1] executing q1_data_preparation_leakage.ipynb
+C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\zmq\_future.py:718: RuntimeWarning: Proactor event loop does not implement add_reader family of methods required for zmq. Registering an additional selector thread for add_reader support via tornado. Use `asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())` to avoid this warning.
+  self._get_loop()
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_f144ece790ad4f7cac5973ba435fd2e0_8ed212a36a184acc81f09cebf2b4afe9'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_e51b8483e01b4c54be6b8e017f93106b'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_95a78f64ea704ef8a47cdac5d60a912c_78462a57955843c69d8086d98fcf09d5'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_15fe610eccab469e8444d528abd6d959_06bc57824c4745dcb7b18c54d056e537'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_a6db111259474431b239e1eb9193b12f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_e59a09f11d6443a08beffe79aff4c1c0_bb8202083a72402995f28435d725b6e0'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_cd517327ffb14acdb10b8eed63804299'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_f5bba7f031e849198d9d10149dc0414e_484a71466ec644f587ea13a1251198db'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_53172a620fb9480d8fd4d7edb7757ed5'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_3943a1b1408c4de3bdd57735bf954d7a_6a2d558b8dc64eec8395b08034466c4a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_c9792e1649a0420ea32fddf4897ee969'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_6193da7a0ff341cead4a3d83b3153477_bc6a20ba184343b5b5381cb4bc29ffe4'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_5e6ac0e4b00e4360ad07abb1577bc9a6'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_6499eb802bc54179809ac251a5fb57ad_b44d2bf4b43e46d7afcd4e49aa2ee202'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_0004237b816c4dc68252d6597c6e92c9'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_7e4430746f3e4db7bf4a79d16a31ea4c_4bb65bc723ac486d93b1ce41761a9f23'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_d32872ddf2414918a390635420b7b42f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_28400_54994a60f7ef464bb212327275807f4f_153d6c0df1854b9aa9035c34988cec48'[0m
+[q1] done in 214.5 s
+[q2] executing q2_classification_error_analysis.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_a758bc6312844d2481144ab54c6500c8_3a035ee9f8824fe2b7e6eb94edc71adb'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_d7d70dea351345ed85248d1a3a88a99c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_8edc4bbfbb924fa89500f84eb7a60870_14b1b91f498d4a0e83438c76e7437a35'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_09e5d8c9ecae42278097c9767b3deef3'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_35b728b87eac442692f21042c4aa01a4_d883db665c3a473fbd9f346ba5de4c1e'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_b7ff798385db4864923f6b5d04f2d044'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_0f13e7f57e454f5698cf42b270fcf70f_604cc9dd3a6a40abb4e5b65b9392a60d'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_ea8763a2bd0445e4ae94d5b709ae4032'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_2aa1cbdca0d648748f5a283c079c7dc3_12d9aed74bb34e0a891213acbcc63f15'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_b604ae7d42734a828f3e3422e6ff3c0f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_76c7191641ca475e984006d7dd81bd18_a5e21bd5347a43c6828ed3d29a93e0ca'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_c6cf77004b174235b5ec11ead2aac2de'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_e41bd6e2cf454d2783ab5820c7488b98_de09280c7e914489a330ad5e7068cd29'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_c382393d79aa4de2a041dce6f60accf4'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_43dc93e0d2104ac3af92d7eb133cf228_3a9f2a05f8bc4df89ee8d53a576bed03'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_6df604c818b147a292b27799e396a077'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_e5db722e22464b64a31c4a7850b1569a_82cb27b7c0e24c45befcb59ccb7f180d'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_98f0f1c117a64d3aa1dc89171c389452'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25108_c77192de91ad4c3c903d3972de40206c_08aaf876459d439dbf21f2483f618d5c'[0m
+[q2] done in 1467.5 s
+[q3] executing q3_regression_regularization.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_fd9774b77324428b966867a84ccbd72a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_7137a7690d17481092dc4f2010ee1c28_b44efa808c8d4303b71d6518b7cee3e2'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_f25003b9d5c54e5c8af3a2f068b627f3'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_48c421924c4d46c9bfee35517b44b21b_2e085fb053bb4e5d831cae657c337d4b'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_3326bca5af684858826f1fd00c2ef3fe'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_09996cdd80724b24a08102d2ffae8237_70918a0b0e7e416c9c911d67b9ff3c80'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_02b65ed32d7e46b4990c9ee2f3e61c2c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_f292f5d4d3864ebb99be15ba38e45be5_553bfe577b38495987635a11c891caa1'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_d22a9888af734b1fb9798a9e53118b34'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_8602b7b3e749469796076df48d27e299_70eb43ff35b346f1a9c6bd0707741eca'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_d559a56d36fc42d196cacc8fd79aaedf'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_164e436c4792499d81a20e8cfbb0832c_1567cb30de5546038808e35b5e6281d0'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_71dd393fca7d4e75b2dd8ed59fee5f05'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_9dfc5cf851ae4fe8a9c71c8fa23a0da3_59fc19321c9d4577bbb22ab8ff70fe15'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_c5928897ba0e417bb4e5e2ffe2d1f769'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_2767cf6df86f41f786e651b935d8941a_3807da0c765942e081a94f8015a03c67'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_b19cc25668f240f0a88eb738d28562ec'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_6974e2489d194617ae423df6200e4773_cc9996d0c0404265a06f037e39f36b13'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_a3c6e73e2f394e899bb18cbfeacfbb93'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_e2a4e51212b24484b139ba19a9b75c4c_747ecca70b9642fc8db3ec8cb4547dc0'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_73805734c1274fd9a5a87127559b46ba'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_806ab194d1be439d92986fb2cdae499c_11a79e59b6494a53bbffe42a17c3159b'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_7c9e06355eb24b48a6faaa8b2158ff49'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_ac8ac64e06b74f568bf89cfc80114808_470c36bd3a7d471097feb009e4c7f5ba'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_ba75bbebda804123bb648f81b3aa1a82'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_5a2ed9ce451e4b90985d2452d2b55d18_07bd54a81dd841588f80c8bbcd0b1214'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_ad2cbed1a1d748f7bd22e75fc37f4250'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_0962be210f0c41ae9ab275ba4c9c235d_cd72c7958a6b4e7a88a89aaef10983e0'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_34aad92f16284d999baac28966e7a6a2'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_14b4bad76cde4192b2cb05fb049e6517_5d95cf83326a4fd7ac74fe090b7709c5'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_32efd6fe363b4727a6e097137f072605'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d6cae6eca26141e0a8ae99d747d36abd_b51b37a71eb84dfa98e766abb9f2143e'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_736dd979873f43c3ba65a22690cb253f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_944d3c9cee1740ca9a98f1ab2f3266e2_6b17b167b309411f933f5cec1269093d'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_9d762c1e898b48ec868d766fe27af609'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_6c4837a7b9aa48f2869d07047b1bdc8e_ef7d9b4c32a3469489a0d97f5b37055a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_3e1331bbd7de4e86b44602488ec2bdaa'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_4ab39f9e4e264ff4b9f362529c15664c_db68e8071cab49d8b9e961b037d2a454'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_13d1515a780549ef8c1ebd797057a47f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_473cfac2474a4c1e88f9aa84181c4c13_d92d09cb414d46e495963874637cf5b0'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_bc80d5bff6974e0bac8340454fc46918'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_efc7e52c9bf24105b5cec9b83b4e9d50_42ae9916ef0b4430a42e1df389d6bae1'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_2d8c402500c34f6c930df8dc65f0955c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_045cabe0775a4650aaee5199ad602a00_a6a80af3df484eafbe63a45e67f87933'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_2ed21cc8cc3448c99b9b9291142c1d09'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_a07be2e537bc4526bdbd6ddd43d2aed3_963cc112dd7241c193043f11f32d8837'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_691703d4bf9c41448586df52a5515948'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_4e96d983d4bc40a6bc46db015672b6d6_1ab3c398fe1e4fb3a183b67f95ffd216'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_7cfb0a00ab3e40068c3aa802dce56ddd'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_4e64bcf1f7684dc787b0609915401a9e_ce2f8218108f43beb4eb674701c30fde'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_42eefb821a624e11946c8d8e893a0c0a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_6e882c2086a14909bbffa048d82a8f92_4fbe4e131c2442a0814f4c2901ad23fe'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_3e8d9e0265f54f6f90db5e3bcd578723'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_89628dc13e364dc0838bca8c4e049c50_b98c572aebe849d99ae62d0e16cc592a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_8bc29b5c5fde4a0c9a3adb2aab40bfe8'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_ef72a75246f1454aa4e90f0a235d812c_273d352a65024618a1efe6cb16e6a4d5'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_cda3b3b45dec40e2a654985c2ea67a41'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_21d60e6e57ea4eadb5ae136fd50a648c_27bbf30ab9b34ab88782f4c02b30d5aa'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_b029e3bbe36c44ce906a122c809dcb63'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_16988_d49d6b80fb774b2abdc9bcfd9fe1cdbb_83bc9cf39bb04636b9ffcbf23b5ac786'[0m
+[q3] done in 688.2 s
+[q4] executing q4_trees_bagging_boosting.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_5e0177da54a842fb87762df3256af27f_42322388c9cd48bcaa1d8df601e57d7c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_116841e48995433c945a21c28fdf5f1d'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_2d46427e4701440ebe3d43698cba7ac1_d1f50c64ae804846be7892439b29143f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_9b6e1f3164a24b588ef0a0cb3c61f441'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_70963f060265480780607ddc9908701f_e482f2ffd98348568959d2267d61c053'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_2a59db9e63684ac5ae3e7c1f375d5e6f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_78e6a923636942ee9ab12c43d2db81e2_a75f6a0d6ed4441899a939fa3e85537f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_c22cab5894ef4ab193f86509b47d6e71'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_133de5c063734eb4ad9915ba837e9c81_4896fccc32b44d65bac06b9f4686b403'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_18e8f3597a614d9dbd2218c9bd902b2a'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_d6847d6c9dfb40219c8c835c2a844181_fc0b65d3289141048fede2b16093aa55'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_4ac78ed4f6ee411a8a1c16cf530be058'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_6811a99c13b84d0cab03899892ddb823_e7a3b1fb9858456298326c6531f67015'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_8183a0706576454980bef32161ec72fd'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_4fb907dee1a64dcf87a147e42ed3ac39_7edcfbd09b8a4a6c937d26c540a44cb4'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_61c9eeb2636b4b85800b12aa414c337f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_7db12219e35f458ca91de92c35042acc_1f28a4749a6248e6a948df197e4b0c8f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_ce8ee18ccc95464ca63b546d233c0423_397f1322a173485bb997d6663e45b76c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_c54d893cde964625b4b1f582d67134ee_3ea079e509544af18663bf704f54735c'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_189a9e84097e43d7b56966a8a8af0cc7_c50111a5fb6542648543fdcab9982847'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_126b62c11a9e4a29b4cf2c4384b9e37b_c9064bf0832242988ef9c7c2510e0847'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_5972d3f4c6934f9a9bb7af2db6fb23fc_76c475f9c0184df08dbd96667b06105f'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_5ffa4371d63244d6aca9e630a49f06f7_b9f6f4037071423aa4bd0ac65cc773bc'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_3bf12a35523b4dd9b611fe557d706cdd_816186fd751f4c4eab738ea612a6bff8'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_5ffa4371d63244d6aca9e630a49f06f7_cdc40820507b43d080b7aeaafe0326d9'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_4092_5ffa4371d63244d6aca9e630a49f06f7_c0073dc4179f4fdd8f32a81e886ee7bb'[0m
+[q4] done in 6302.4 s
+[q5] executing q5_robustness_model_selection.ipynb
+[IPKernelApp] WARNING | Kernel is running over TCP without encryption. All communication (including code and outputs) is sent in plain text and is susceptible to eavesdropping. Use IPC transport or launch with kernel manager-provisioned CurveZMQ keys to enable transport encryption.
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25532_0ca1aebd633444679856958bda7b15c0_9bc1c44f50854c609012742acce40c43'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25532_799ca36a1d0c4b85b0437d7fe901e943_039d20e6c1b04cfc8ca02a1c3fabedf2'[0m
+Traceback (most recent call last):
+  File [35m"C:\Users\enes\Desktop\463 takehome exam\.venv\Lib\site-packages\joblib\externals\loky\backend\resource_tracker.py"[0m, line [35m386[0m, in [35mmain[0m
+    del [31mcache[rtype][0m[1;31m[name][0m
+        [31m~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+[1;35mKeyError[0m: [35m'C:\\Users\\enes\\AppData\\Local\\Temp\\joblib_memmapping_folder_25532_799ca36a1d0c4b85b0437d7fe901e943_5017aba595fd405ca5662cb41acf782d'[0m
+[q5] done in 930.9 s
+copied 66 LaTeX tables and 29 PDF figures to C:\Users\enes\Desktop\463 takehome exam\CENG463_Midterm_STUDENTID\report\generated
+
+real	160m8.106s
+user	0m0.015s
+sys	0m0.000s
+exit: 0

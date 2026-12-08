@@ -1,0 +1,7 @@
+scenario,winner (min-max),runner-up (min-max),margin,winner (rank-based)
+base weights,Categorical NB,Decision tree,0.08755204662760463,Categorical NB
+equal weights,Categorical NB,Logistic regression,0.03687768787106904,Categorical NB
+performance only,Gradient boosting,AdaBoost,0.18916248449761763,Gradient boosting
+performance + robustness,Categorical NB,Random forest,0.026159324918321736,Categorical NB
+interpretability first,Categorical NB,Decision tree,0.07871510719067698,Categorical NB
+deployment cost first,Categorical NB,Decision tree,0.02158498372542228,Decision tree

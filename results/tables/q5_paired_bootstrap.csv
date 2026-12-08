@@ -1,0 +1,5 @@
+comparison (A - B),predictions,n rows,observed difference,95% CI low,95% CI high,P(difference > 0),A alone 95% CI,B alone 95% CI
+Gradient boosting - AdaBoost,validation,9758,0.006517322761196098,0.0007655840898266736,0.012199102953453785,0.987,"[0.808, 0.827]","[0.801, 0.820]"
+Gradient boosting - AdaBoost,10-fold OOF (training),29274,0.0076085478753438185,0.0043542144910477445,0.010975463333875168,1.0,"[0.811, 0.822]","[0.803, 0.814]"
+Gradient boosting - Logistic regression,validation,9758,0.03615182599109901,0.029321297140118222,0.04327777084628348,1.0,"[0.808, 0.827]","[0.771, 0.791]"
+Gradient boosting - Logistic regression,10-fold OOF (training),29274,0.032022353747349186,0.027891879625033488,0.03610286368245197,1.0,"[0.811, 0.822]","[0.779, 0.790]"

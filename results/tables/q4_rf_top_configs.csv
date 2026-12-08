@@ -1,0 +1,9 @@
+configuration,CV macro-F1,sd,train macro-F1
+"class_weight=balanced_subsample, max_depth=None, max_features=0.3, min_samples_leaf=3",0.8042492864430137,0.004701445882416794,0.905805018214075
+"class_weight=None, max_depth=None, max_features=0.3, min_samples_leaf=5",0.8029927159587554,0.004828579931451848,0.8630218966199077
+"class_weight=balanced_subsample, max_depth=20, max_features=0.6, min_samples_leaf=1",0.8028842437455423,0.005158984303297417,0.9179970272005642
+"class_weight=None, max_depth=None, max_features=0.3, min_samples_leaf=3",0.8026250304358673,0.004813424647518259,0.8969310468753962
+"class_weight=balanced_subsample, max_depth=None, max_features=0.6, min_samples_leaf=3",0.8025535380673828,0.0037553959662092935,0.9361355088560319
+"class_weight=balanced_subsample, max_depth=None, max_features=0.6, min_samples_leaf=5",0.8021010980301229,0.003787229735835679,0.8930005624566277
+"class_weight=None, max_depth=20, max_features=0.3, min_samples_leaf=1",0.8017025907075126,0.00557112697152565,0.9334875134675343
+"class_weight=balanced_subsample, max_depth=20, max_features=0.3, min_samples_leaf=1",0.8014835103674829,0.006587008104145467,0.9080058834133059

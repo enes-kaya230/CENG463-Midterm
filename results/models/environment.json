@@ -1,0 +1,15 @@
+{
+  "os": "Windows 11 (10.0.26200)",
+  "machine": "AMD64",
+  "python": "3.14.6",
+  "logical_cpus": 20,
+  "n_jobs_used": 16,
+  "ram_gb": 15.7,
+  "cpu": "12th Gen Intel(R) Core(TM) i7-12700H",
+  "numpy": "2.5.5",
+  "pandas": "3.1.2",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "matplotlib": "3.11.2",
+  "joblib": "1.6.0"
+}

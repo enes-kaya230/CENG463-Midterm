@@ -1,0 +1,7 @@
+n,splitter,positives in sample,mean of smallest fold positive count,P(a fold has <= 1 positive)
+40,KFold (random),10,0.672,0.982
+40,StratifiedKFold,10,2.0,0.0
+100,KFold (random),24,2.628,0.096
+100,StratifiedKFold,24,4.0,0.0
+400,KFold (random),96,14.776,0.0
+400,StratifiedKFold,96,19.0,0.0

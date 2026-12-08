@@ -1,0 +1,9 @@
+leaf,decision path,training rows,share of training,P(>50K) training,P(>50K) validation,predicted
+3,"marital_status != Married-civ-spouse AND capital_gain <= 7,139.5 AND education_num <= 12.5",12531,0.42805902848944455,0.02418003351687814,0.023339749759384024,<=50K
+10,"marital_status = Married-civ-spouse AND capital_gain <= 5,095.5 AND education_num <= 11.5",8488,0.2899501263920202,0.29135249764373233,0.28778467908902694,<=50K
+11,"marital_status = Married-civ-spouse AND capital_gain <= 5,095.5 AND education_num > 11.5",3742,0.12782674045227846,0.6504543025120256,0.6512345679012346,>50K
+4,"marital_status != Married-civ-spouse AND capital_gain <= 7,139.5 AND education_num > 12.5",3155,0.10777481724397076,0.14548335974643423,0.1366906474820144,<=50K
+13,"marital_status = Married-civ-spouse AND capital_gain > 5,095.5 AND age <= 60.5",948,0.03238368518138963,1.0,1.0,>50K
+7,"marital_status != Married-civ-spouse AND capital_gain > 7,139.5 AND capital_gain > 8,255.0",259,0.008847441415590627,0.9922779922779923,1.0,>50K
+14,"marital_status = Married-civ-spouse AND capital_gain > 5,095.5 AND age > 60.5",137,0.00467992074878732,0.927007299270073,0.9318181818181818,>50K
+6,"marital_status != Married-civ-spouse AND capital_gain > 7,139.5 AND capital_gain <= 8,255.0",14,0.00047824007651841227,0.5714285714285714,0.6,>50K

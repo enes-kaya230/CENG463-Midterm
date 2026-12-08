@@ -1,0 +1,4 @@
+file,size,SHA-256 (first 16 hex digits)
+data/raw/adult_openml1590.csv,5.32 MB,d273d956c28eba72
+data/raw/AmesHousing.txt,0.96 MB,6cfe6cb525ba437d
+data/splits/adult_split_seed463.csv,0.59 MB,11a993694710a798

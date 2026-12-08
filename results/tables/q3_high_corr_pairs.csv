@@ -1,0 +1,7 @@
+feature A,feature B,r
+GarageQual,GarageCond,0.9532340948980715
+GarageCars,GarageArea,0.8926169008136523
+Fireplaces,FireplaceQu,0.8697322581100685
+YearBuilt,GarageYrBlt,0.8462888247502395
+PoolArea,PoolQC,0.8163734402557374
+GrLivArea,TotRmsAbvGrd,0.8060359418013757

@@ -1,0 +1,13 @@
+model,feature,MDI share,MDI rank (of 15),permutation drop,permutation rank (of 15)
+Decision tree (unpruned),noise_continuous,0.10500180594060698,4,-0.001585307431645988,14
+Decision tree (unpruned),noise_categorical,0.09630287152419732,5,-0.002043928431137265,15
+Decision tree (unpruned),fnlwgt,0.1082559592392581,3,0.002958578412100632,10
+Decision tree (tuned),noise_continuous,0.002764214166527325,10,0.0003803250618164444,10
+Decision tree (tuned),noise_categorical,0.0,14,0.0,13
+Decision tree (tuned),fnlwgt,0.0009861040158048874,12,0.0010939476931831394,9
+Random forest (tuned),noise_continuous,0.06471637482751987,7,-0.0009754344527315272,14
+Random forest (tuned),noise_categorical,0.04207713550977928,10,-0.00133954666271886,15
+Random forest (tuned),fnlwgt,0.06553504671822158,6,0.0018369992235241605,10
+Gradient boosting (tuned),noise_continuous,0.015917148660027962,9,-0.00030898666500579487,14
+Gradient boosting (tuned),noise_categorical,0.011857127871206564,11,-0.0004100274819523575,15
+Gradient boosting (tuned),fnlwgt,0.016642025017860412,8,0.0017531525944923688,12

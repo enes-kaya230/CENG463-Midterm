@@ -1,0 +1,47 @@
+{
+  "frozen": {
+    "Decision tree": {
+      "params": {
+        "model__ccp_alpha": 0.0003,
+        "model__class_weight": null,
+        "model__criterion": "entropy",
+        "model__max_depth": null,
+        "model__min_samples_leaf": 5
+      },
+      "cv_macro_f1": 0.7950686250374266,
+      "cv_macro_f1_sd": 0.00601999446933286
+    },
+    "Random forest": {
+      "params": {
+        "model__class_weight": "balanced_subsample",
+        "model__max_depth": null,
+        "model__max_features": 0.3,
+        "model__min_samples_leaf": 3,
+        "model__n_estimators": 100
+      },
+      "cv_macro_f1": 0.8042492864430137,
+      "cv_macro_f1_sd": 0.004701445882416794
+    },
+    "AdaBoost": {
+      "params": {
+        "model__class_weight": null,
+        "model__estimator__n_estimators": 721,
+        "model__estimator__learning_rate": 1.0,
+        "model__estimator__estimator__max_depth": 5
+      },
+      "cv_macro_f1": 0.8127623408982121,
+      "cv_macro_f1_sd": 0.006107120740370696
+    },
+    "Gradient boosting": {
+      "params": {
+        "model__class_weight": null,
+        "model__estimator__n_estimators": 436,
+        "model__estimator__learning_rate": 0.05,
+        "model__estimator__max_depth": 5
+      },
+      "cv_macro_f1": 0.8158353791469075,
+      "cv_macro_f1_sd": 0.007591128996746182
+    }
+  },
+  "reference": "Categorical NB"
+}

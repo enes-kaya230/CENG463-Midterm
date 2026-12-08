@@ -1,0 +1,8 @@
+model,Dirichlet around base weights (conc. 50),"uniform Dirichlet(1,...,1)"
+Logistic regression,0.0505,0.3477
+Categorical NB,0.8591,0.5556
+k-NN,0.0,0.0002
+Decision tree,0.0135,0.0494
+Random forest,0.0502,0.017
+AdaBoost,0.0,0.0
+Gradient boosting,0.0267,0.0301

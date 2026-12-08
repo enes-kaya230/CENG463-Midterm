@@ -1,0 +1,12 @@
+\begin{tabular}{lllrl}
+\toprule
+scenario & winner (min-max) & runner-up (min-max) & margin & winner (rank-based) \\
+\midrule
+base weights & Categorical NB & Decision tree & 0.088 & Categorical NB \\
+equal weights & Categorical NB & Logistic regression & 0.037 & Categorical NB \\
+performance only & Gradient boosting & AdaBoost & 0.189 & Gradient boosting \\
+performance + robustness & Categorical NB & Random forest & 0.026 & Categorical NB \\
+interpretability first & Categorical NB & Decision tree & 0.079 & Categorical NB \\
+deployment cost first & Categorical NB & Decision tree & 0.022 & Decision tree \\
+\bottomrule
+\end{tabular}

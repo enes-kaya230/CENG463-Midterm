@@ -1,0 +1,16 @@
+\begin{tabular}{llrrrr}
+\toprule
+model & class & precision & recall & F1 & support \\
+\midrule
+Majority dummy & $\leq$50K & 0.7606 & 1.0000 & 0.8640 & 7,422 \\
+Majority dummy & $>$50K & 0.0000 & 0.0000 & 0.0000 & 2,336 \\
+Logistic regression & $\leq$50K & 0.8803 & 0.9305 & 0.9047 & 7,422 \\
+Logistic regression & $>$50K & 0.7303 & 0.5980 & 0.6576 & 2,336 \\
+Categorical NB & $\leq$50K & 0.9373 & 0.8416 & 0.8868 & 7,422 \\
+Categorical NB & $>$50K & 0.6199 & 0.8211 & 0.7064 & 2,336 \\
+Gaussian NB & $\leq$50K & 0.8865 & 0.8839 & 0.8852 & 7,422 \\
+Gaussian NB & $>$50K & 0.6344 & 0.6404 & 0.6374 & 2,336 \\
+k-NN & $\leq$50K & 0.8817 & 0.9240 & 0.9024 & 7,422 \\
+k-NN & $>$50K & 0.7152 & 0.6062 & 0.6562 & 2,336 \\
+\bottomrule
+\end{tabular}

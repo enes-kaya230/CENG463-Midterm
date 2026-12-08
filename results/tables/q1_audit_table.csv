@@ -1,0 +1,16 @@
+variable,type,unique,missing (%),range / levels,issue,decision
+age,numeric (int),74,0.0,17 – 90,17–90; 90 is a top-code,keep; scale for LR/k-NN
+workclass,nominal,8,5.73,8 levels,5.7% missing (jointly with occupation); 2 tiny levels,'Missing' category; pool rare
+fnlwgt,numeric (int),28523,0.0,"12,285 – 1,490,400","sampling weight, not a personal attribute; range ~1e4–1.5e6",keep but flag; scale; control in Q4e
+education,nominal,16,0.0,16 levels,1:1 relabelling of education-num,drop (redundant)
+education-num,ordinal (int),16,0.0,1 – 16,1–16,keep as numeric
+marital-status,nominal,7,0.0,7 levels,redundant with relationship/sex,keep; note redundancy
+occupation,nominal,14,5.75,14 levels,5.8% missing; missingness informative,'Missing' category
+relationship,nominal,6,0.0,6 levels,Husband/Wife encode sex + marriage,keep; note redundancy
+race,nominal,5,0.0,5 levels,sensitive attribute; 5 levels,keep; fairness check
+sex,nominal,2,0.0,2 levels,sensitive attribute,keep; fairness check
+capital-gain,numeric (int),123,0.0,"0 – 99,999","91.7% zeros; 99,999 sentinel (top-code)",keep; zero-aware bins for NB
+capital-loss,numeric (int),99,0.0,"0 – 4,356",95.3% zeros; heavy tail,keep; zero-aware bins for NB
+hours-per-week,numeric (int),96,0.0,1 – 99,1–99; 99 is a top-code,keep; scale for LR/k-NN
+native-country,nominal,41,1.75,41 levels,"1.8% missing; 41 levels, rare/singleton levels",'Missing'; pool levels < 30 rows
+class,target (binary),2,0.0,2 levels,23.9% '>50K' (imbalance 3.2:1),stratify; macro-F1/PR-AUC

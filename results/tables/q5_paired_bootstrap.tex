@@ -1,0 +1,10 @@
+\begin{tabular}{p{4.2cm}p{2.3cm}rrrrrll}
+\toprule
+comparison (A - B) & predictions & n rows & observed difference & 95\% CI low & 95\% CI high & P(difference $>$ 0) & A alone 95\% CI & B alone 95\% CI \\
+\midrule
+Gradient boosting - AdaBoost & validation & 9,758 & 0.0065 & 0.0008 & 0.0122 & 0.9870 & [0.808, 0.827] & [0.801, 0.820] \\
+Gradient boosting - AdaBoost & 10-fold OOF (training) & 29,274 & 0.0076 & 0.0044 & 0.0110 & 1.0000 & [0.811, 0.822] & [0.803, 0.814] \\
+Gradient boosting - Logistic regression & validation & 9,758 & 0.0362 & 0.0293 & 0.0433 & 1.0000 & [0.808, 0.827] & [0.771, 0.791] \\
+Gradient boosting - Logistic regression & 10-fold OOF (training) & 29,274 & 0.0320 & 0.0279 & 0.0361 & 1.0000 & [0.811, 0.822] & [0.779, 0.790] \\
+\bottomrule
+\end{tabular}

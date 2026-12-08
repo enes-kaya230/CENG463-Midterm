@@ -1,0 +1,5 @@
+model,Spearman rank corr.,top-3 by MDI,top-3 by permutation,fnlwgt MDI rank,fnlwgt permutation rank
+Decision tree,0.9668655851922022,"marital_status, capital_gain, education_num","marital_status, education_num, capital_gain",11,9
+Random forest,0.7142857142857143,"marital_status, age, education_num","marital_status, education_num, capital_gain",6,13
+AdaBoost,0.6263736263736264,"capital_gain, age, capital_loss","marital_status, capital_gain, age",4,12
+Gradient boosting,0.901098901098901,"marital_status, capital_gain, education_num","marital_status, capital_gain, education_num",8,11

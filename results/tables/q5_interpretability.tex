@@ -1,0 +1,13 @@
+\begin{tabular}{lrp{8cm}}
+\toprule
+model & interpretability & justification \\
+\midrule
+Logistic regression & 4 & additive log-odds; one coefficient per (one-hot) attribute level \\
+Categorical NB & 4 & additive per-attribute likelihood tables; independence assumption \\
+k-NN & 2 & no global model; explanation by similar training cases \\
+Decision tree & 4 & one global rule set with 91 leaves \\
+Random forest & 1 & hundreds of deep, decorrelated trees \\
+AdaBoost & 1 & weighted sum of 721 depth-5 trees \\
+Gradient boosting & 1 & hundreds of interacting trees fitted to residuals \\
+\bottomrule
+\end{tabular}

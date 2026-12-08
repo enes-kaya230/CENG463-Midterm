@@ -1,0 +1,5 @@
+model,search space,configurations,fits (5-fold)
+Logistic regression,"C in [0.001, 0.01, 0.1, 1, 10, 100]; class_weight in [None, 'balanced']",12,60
+Categorical NB,"n_bins in [5, 10, 20, 40, 80, 160, 320, 640, 1280]; alpha in [0.0001, 0.001, 0.01, 0.1, 0.5, 1.0, 2.0]; fit_prior in [True, False]",126,630
+Gaussian NB,"var_smoothing in [1e-09, 1e-06, 0.001, 0.01, 0.03, 0.1, 0.3, 1.0]; priors in [empirical, [0.5, 0.5]]",16,80
+k-NN,"n_neighbors in [5, 15, 25, 51, 101, 151]; weights in ['uniform', 'distance']; p in [1, 2]",24,120

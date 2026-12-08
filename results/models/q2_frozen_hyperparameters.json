@@ -1,0 +1,40 @@
+{
+  "frozen": {
+    "Logistic regression": {
+      "params": {
+        "model__C": 10,
+        "model__class_weight": null
+      },
+      "cv_macro_f1": 0.7851846497183322,
+      "cv_macro_f1_sd": 0.003417382224739411
+    },
+    "Categorical NB": {
+      "params": {
+        "model__alpha": 0.0001,
+        "model__fit_prior": true,
+        "prep__num__bin__n_bins": 640
+      },
+      "cv_macro_f1": 0.7954897589128833,
+      "cv_macro_f1_sd": 0.004771245562940695
+    },
+    "Gaussian NB": {
+      "params": {
+        "model__priors": null,
+        "model__var_smoothing": 0.3
+      },
+      "cv_macro_f1": 0.7640576463202438,
+      "cv_macro_f1_sd": 0.00631961414013229
+    },
+    "k-NN": {
+      "params": {
+        "model__n_neighbors": 15,
+        "model__p": 2,
+        "model__weights": "uniform"
+      },
+      "cv_macro_f1": 0.7763431885470201,
+      "cv_macro_f1_sd": 0.004020014163622851
+    }
+  },
+  "best_naive_bayes": "Categorical NB",
+  "strongest_non_tree": "Categorical NB"
+}

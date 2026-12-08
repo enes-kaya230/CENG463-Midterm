@@ -1,0 +1,3 @@
+criterion,best other settings,CV macro-F1,sd,train macro-F1,validation macro-F1,leaves,depth
+gini,"ccp_alpha=0.0001, class_weight=None, max_depth=16, min_samples_leaf=5",0.7911729947802193,0.006790814735088506,0.82541773652698,0.8017177548039539,149,16
+entropy,"ccp_alpha=0.0003, class_weight=None, max_depth=None, min_samples_leaf=5",0.7950686250374266,0.00601999446933286,0.8099905669163572,0.7968131291705165,91,15

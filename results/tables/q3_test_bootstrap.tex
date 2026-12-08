@@ -1,0 +1,13 @@
+\begin{tabular}{lrlrlr}
+\toprule
+model & test RMSE (USD) & 95\% interval & difference to selected & 95\% interval of difference & resamples better than selected (\%) \\
+\midrule
+Dummy (mean) & 78,978 & [71,778, 85,933] & 60,351 & [53,451, 67,051] & 0.0 \\
+OLS & 18,841 & [16,755, 20,783] & 214 & [-430, 863] & 26.4 \\
+Ridge & 18,395 & [16,391, 20,299] & -232 & [-564, 76] & 91.3 \\
+Lasso (selected) & 18,627 & [16,560, 20,534] & 0 & -- & 0.0 \\
+Decision tree & 30,438 & [26,971, 33,864] & 11,811 & [8,544, 15,238] & 0.0 \\
+Random forest & 21,875 & [19,401, 24,393] & 3,248 & [1,566, 5,010] & 0.0 \\
+Gradient boosting & 18,591 & [16,262, 20,762] & -36 & [-1,394, 1,333] & 50.4 \\
+\bottomrule
+\end{tabular}

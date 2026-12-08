@@ -1,0 +1,12 @@
+\begin{tabular}{lrlrrrrrrr}
+\toprule
+family & depth & class\_weight & learning\_rate & best n\_estimators & CV at best n & CV at last stage & CV lost after the peak & train at best n & train at last stage \\
+\midrule
+AdaBoost & 5 & None & 0.1 & 800 & 0.8044 & 0.8044 & 0.0000 & 0.8082 & 0.8082 \\
+AdaBoost & 5 & None & 0.5 & 694 & 0.8118 & 0.8110 & 0.0008 & 0.8233 & 0.8234 \\
+AdaBoost & 5 & None & 1 & 721 & 0.8128 & 0.8115 & 0.0013 & 0.8356 & 0.8363 \\
+Gradient boosting & 5 & None & 0.05 & 436 & 0.8158 & 0.8135 & 0.0023 & 0.8529 & 0.8757 \\
+Gradient boosting & 5 & None & 0.1 & 160 & 0.8154 & 0.8071 & 0.0083 & 0.8453 & 0.9207 \\
+Gradient boosting & 5 & None & 0.3 & 69 & 0.8138 & 0.7947 & 0.0191 & 0.8581 & 0.9954 \\
+\bottomrule
+\end{tabular}

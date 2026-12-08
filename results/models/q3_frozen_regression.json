@@ -1,0 +1,39 @@
+{
+  "frozen": {
+    "OLS": {
+      "regressor__model__fit_intercept": true
+    },
+    "Ridge": {
+      "regressor__model__alpha": 39.810717055349734
+    },
+    "Lasso": {
+      "regressor__model__alpha": 0.00046415888336127773
+    },
+    "Decision tree": {
+      "regressor__model__max_depth": 12,
+      "regressor__model__min_samples_leaf": 10
+    },
+    "Random forest": {
+      "regressor__model__max_features": 0.33,
+      "regressor__model__min_samples_leaf": 1
+    },
+    "Gradient boosting": {
+      "regressor__model__learning_rate": 0.01,
+      "regressor__model__max_depth": 3,
+      "regressor__model__n_estimators": 2000
+    }
+  },
+  "selected": "Lasso",
+  "alpha_info": {
+    "Ridge": {
+      "alpha_min": 39.810717055349734,
+      "alpha_1se": 158.48931924611142,
+      "cv_rmse_min": 19801.055838207933
+    },
+    "Lasso": {
+      "alpha_min": 0.00046415888336127773,
+      "alpha_1se": 0.0006812920690579609,
+      "cv_rmse_min": 19646.999426236638
+    }
+  }
+}

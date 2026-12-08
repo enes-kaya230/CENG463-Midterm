@@ -1,0 +1,13 @@
+\begin{tabular}{lp{5.5cm}rrrr}
+\toprule
+model & best hyperparameters & CV RMSE & CV RMSE sd & CV MAE & CV R2 \\
+\midrule
+Dummy (mean) & - & 77,877 & 2,842 & 57,459 & -0.0042 \\
+OLS & - & 22,573 & 3,188 & 14,114 & 0.9123 \\
+Ridge & alpha=39.81 & 19,801 & 1,048 & 13,230 & 0.9343 \\
+Lasso & alpha=0.0004642 & 19,647 & 709 & 13,036 & 0.9356 \\
+Decision tree & max\_depth=12, min\_samples\_leaf=10 & 34,315 & 662 & 23,036 & 0.8037 \\
+Random forest & max\_features=0.33, min\_samples\_leaf=1 & 23,641 & 1,741 & 15,137 & 0.9073 \\
+Gradient boosting & learning\_rate=0.01, max\_depth=3, n\_estimators=2000 & 20,460 & 1,205 & 13,484 & 0.9302 \\
+\bottomrule
+\end{tabular}

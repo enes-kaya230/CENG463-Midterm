@@ -1,0 +1,12 @@
+\begin{tabular}{p{3.6cm}rp{2.6cm}p{2.6cm}p{5.2cm}}
+\toprule
+criterion & base weight & winner at weight 0 & winner at weight 0.7 & switch points \\
+\midrule
+performance (CV macro-F1) & 0.35 & Categorical NB & Gradient boosting & 0.52: Gradient boosting \\
+robustness (MCAR macro-F1) & 0.20 & Decision tree & Categorical NB & 0.10: Categorical NB \\
+interpretability (1-5) & 0.15 & Random forest & Categorical NB & 0.07: Categorical NB \\
+implementation complexity (points) & 0.15 & Categorical NB & Logistic regression & 0.25: Logistic regression \\
+inference (ms/1k rows) & 0.10 & Categorical NB & Decision tree & 0.42: Decision tree \\
+training time (s, 1 core) & 0.05 & Categorical NB & Categorical NB & none \\
+\bottomrule
+\end{tabular}

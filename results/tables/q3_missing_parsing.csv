@@ -1,0 +1,28 @@
+variable,naive pandas NaN,true blank cells,'NA'/'None' category
+Pool QC,2917,0,2917
+Misc Feature,2824,0,2824
+Alley,2732,0,2732
+Fence,2358,0,2358
+Mas Vnr Type,1775,23,1752
+Fireplace Qu,1422,0,1422
+Lot Frontage,490,490,0
+Garage Qual,159,1,158
+Garage Cond,159,1,158
+Garage Yr Blt,159,159,0
+Garage Finish,159,2,157
+Garage Type,157,0,157
+Bsmt Exposure,83,4,79
+BsmtFin Type 2,81,2,79
+Bsmt Cond,80,1,79
+Bsmt Qual,80,1,79
+BsmtFin Type 1,80,1,79
+Mas Vnr Area,23,23,0
+Bsmt Full Bath,2,2,0
+Bsmt Half Bath,2,2,0
+BsmtFin SF 1,1,1,0
+BsmtFin SF 2,1,1,0
+Electrical,1,1,0
+Total Bsmt SF,1,1,0
+Bsmt Unf SF,1,1,0
+Garage Area,1,1,0
+Garage Cars,1,1,0

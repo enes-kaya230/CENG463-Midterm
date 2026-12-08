@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrr}
+\toprule
+model & MAE (USD) & RMSE (USD) & R2 & RMSLE \\
+\midrule
+Dummy (mean) & 58,182 & 78,978 & -0.0000 & 0.4112 \\
+OLS & 12,959 & 18,841 & 0.9431 & 0.1076 \\
+Ridge & 12,719 & 18,395 & 0.9458 & 0.1010 \\
+Lasso (selected by CV) & 12,787 & 18,627 & 0.9444 & 0.1022 \\
+Decision tree & 20,919 & 30,438 & 0.8515 & 0.1620 \\
+Random forest & 14,502 & 21,875 & 0.9233 & 0.1160 \\
+Gradient boosting & 12,719 & 18,591 & 0.9446 & 0.1038 \\
+\bottomrule
+\end{tabular}

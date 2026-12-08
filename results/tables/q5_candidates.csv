@@ -1,0 +1,8 @@
+candidate,from,type,frozen hyperparameters
+Logistic regression,Q2,linear (probabilistic),"C=10, class_weight=None"
+Categorical NB,Q2,probabilistic (generative),"alpha=0.0001, fit_prior=True, n_bins=640"
+k-NN,Q2,instance-based,"n_neighbors=15, p=2, weights=uniform"
+Decision tree,Q4,single tree,"ccp_alpha=0.0003, class_weight=None, criterion=entropy, max_depth=None, min_samples_leaf=5"
+Random forest,Q4,ensemble (bagging),"class_weight=balanced_subsample, max_depth=None, max_features=0.3, min_samples_leaf=3, n_estimators=100"
+AdaBoost,Q4,ensemble (boosting),"class_weight=None, n_estimators=721, learning_rate=1, base_max_depth=5"
+Gradient boosting,Q4,ensemble (boosting),"class_weight=None, n_estimators=436, learning_rate=0.05, max_depth=5"

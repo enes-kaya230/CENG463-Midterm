@@ -1,0 +1,17 @@
+row_id,age,workclass,edu,marital,occupation,relationship,sex,gain,loss,hours,y,p_>50K,error,pattern
+34734,51.0,Federal-gov,13.0,Married-civ-spouse,Exec-managerial,Husband,Male,0.0,1902.0,40.0,0,0.9998347831635518,FP,P2 non-zero capital gain/loss
+45268,57.0,Private,11.0,Married-civ-spouse,Prof-specialty,Husband,Male,0.0,1902.0,45.0,0,0.9993031087946053,FP,P2 non-zero capital gain/loss
+13783,51.0,Private,10.0,Married-civ-spouse,Exec-managerial,Husband,Male,0.0,1902.0,40.0,0,0.9992977472981249,FP,P2 non-zero capital gain/loss
+8400,47.0,Self-emp-inc,16.0,Married-civ-spouse,Prof-specialty,Husband,Male,0.0,0.0,50.0,0,0.999053243977117,FP,"P3 FP: spouse, over-confident (p >= 0.9)"
+34102,57.0,Self-emp-inc,15.0,Married-civ-spouse,Prof-specialty,Husband,Male,0.0,0.0,40.0,0,0.9976570030861327,FP,"P3 FP: spouse, over-confident (p >= 0.9)"
+1418,55.0,Self-emp-inc,16.0,Married-civ-spouse,Prof-specialty,Husband,Male,0.0,2179.0,60.0,0,0.9975597353948095,FP,P2 non-zero capital gain/loss
+3453,74.0,Private,10.0,Divorced,Sales,Not-in-family,Female,7262.0,0.0,30.0,1,2.5610234723038518e-08,FN,P2 non-zero capital gain/loss
+39554,22.0,Private,10.0,Never-married,Other-service,Own-child,Male,0.0,0.0,32.0,1,1.7115720848329506e-06,FN,P6 FN: no spouse in household
+7720,23.0,Private,10.0,Never-married,Craft-repair,Own-child,Male,0.0,0.0,40.0,1,5.5001543341572835e-05,FN,P6 FN: no spouse in household
+29128,21.0,Private,9.0,Married-civ-spouse,Prof-specialty,Own-child,Male,0.0,0.0,40.0,1,8.438945247773881e-05,FN,P6 FN: no spouse in household
+3059,22.0,Private,10.0,Never-married,Sales,Not-in-family,Male,0.0,0.0,25.0,1,0.00015656444886960803,FN,P6 FN: no spouse in household
+41430,33.0,Private,4.0,Never-married,Farming-fishing,Not-in-family,Male,0.0,0.0,40.0,1,0.00021396749621060225,FN,P6 FN: no spouse in household
+404,43.0,Private,9.0,Married-civ-spouse,Machine-op-inspct,Husband,Male,0.0,0.0,65.0,0,0.5911064985162046,FP,P1 borderline score (0.4-0.6)
+20477,76.0,Self-emp-inc,5.0,Married-civ-spouse,Prof-specialty,Husband,Male,0.0,0.0,40.0,0,0.5517197413756932,FP,P1 borderline score (0.4-0.6)
+35577,70.0,Self-emp-not-inc,9.0,Married-civ-spouse,Exec-managerial,Husband,Male,0.0,0.0,3.0,0,0.5737281337781392,FP,P1 borderline score (0.4-0.6)
+34381,33.0,Private,9.0,Married-civ-spouse,Craft-repair,Husband,Male,0.0,0.0,40.0,0,0.5498138964357301,FP,P1 borderline score (0.4-0.6)
